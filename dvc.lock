@@ -51,21 +51,19 @@ stages:
           - 100
           - 200
           max_depth:
-          - 3
-          - 6
-          - 10
+          - 1
           test_size: 0.2
           seed: 42
     outs:
     - path: metriques.json
       hash: md5
-      md5: 31cf1eebdf13f25bc822699b79448bf9
-      size: 78
+      md5: b8f3cd7b029825592350fd4aa540dbe7
+      size: 106
     - path: modeles/modele_final.pkl
       hash: md5
-      md5: 81e337e23c527bf5e47491e3b0a78b2d
-      size: 73409
+      md5: 4a8055e833a0ad62d0fe13a55c263772
+      size: 69169
     - path: modeles/run_id.txt
       hash: md5
-      md5: 32b0fd2106e1264db620d89f53f7fc54
+      md5: 248ded377b547a77513d5f0ae72da582
       size: 32
