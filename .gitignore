@@ -6,3 +6,4 @@ mlflow.db
 mlruns/
 mlartifacts/
 data/corrompu.csv
+data/vins.csv
