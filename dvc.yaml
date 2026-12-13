@@ -1,0 +1,32 @@
+
+stages:
+
+  preparer:
+    cmd: python src/preparer.py
+    deps:
+      - src/preparer.py
+    outs:
+      - data/vins.csv
+
+  valider:
+    cmd: python src/valider.py data/vins.csv
+    deps:
+      - src/valider.py
+      - data/vins.csv
+    outs:
+      - reports/validation.ok
+
+  entrainer:
+    cmd: python src/entrainer.py
+    deps:
+      - src/entrainer.py
+      - data/vins.csv
+      - reports/validation.ok
+    params:
+      - entrainement
+    outs:
+      - modeles/modele_final.pkl
+      - modeles/run_id.txt
+    metrics:
+      - metriques.json:
+          cache: false
